@@ -1,1 +1,1 @@
-Welcome to the soshio wiki!
+Welcome!
